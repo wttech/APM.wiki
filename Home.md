@@ -1,4 +1,4 @@
-![logo](https://github.com/Cognifide/APM/blob/master/misc/apmLogo.png)
+![logo](https://github.com/Cognifide/APM/raw/master/misc/apmLogo.png)
 ## Getting started
 
 ### What is APM

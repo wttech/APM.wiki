@@ -1,7 +1,7 @@
 * [[Getting Started|Home]]
     * [[Short Tool History|ToolHistory]]
     * [[Roadmap|Roadmap]]
-* [[How To Use|Usage]]
+* How To Use
     * [[Installation guide|Installing]]
     * [[Basic User guide|BasicUserGuide]]
         * [[History audit|History]]
