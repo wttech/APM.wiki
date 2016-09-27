@@ -16,8 +16,8 @@ In order to validate that the installation was successful:
 ### AEM compatibility
 The tool is heavily dependent on the AEM instance version. The main development version supports the latest AEM version released
 
-| AEM version | Support | Last stable release |
-| -------- | ------------ |
-| AEM 6.2 | Supported in development version (master) | |
-| AEM 6.1 | Supported, released on demand (master-aem61)| |
-| AEM 6.0 and earlier | not supported | N/A |
+| AEM version         | Support                                      | Last stable release |
+| ------------------- | -------------------------------------------- | ------------------- |
+| AEM 6.2             | Supported in development version (master)    |                     |
+| AEM 6.1             | Supported, released on demand (master-aem61) |                     |
+| AEM 6.0 and earlier | not supported                                | N/A                 |
