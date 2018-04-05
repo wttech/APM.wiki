@@ -18,6 +18,8 @@ The tool is heavily dependent on the AEM instance version. The main development 
 
 | AEM version         | Support                                      | Last stable release |
 | ------------------- | -------------------------------------------- | ------------------- |
-| AEM 6.2             | Supported in development version (master)    |                     |
+| AEM 6.4             | Supported in development version (master)    | 3.1.0               |
+| AEM 6.3             | Supported                                    | 3.0.2               |
+| AEM 6.2             | Supported                                    |                     |
 | AEM 6.1             | Supported, released on demand (master-aem61) |                     |
 | AEM 6.0 and earlier | not supported                                | N/A                 |
