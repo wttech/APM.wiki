@@ -13,7 +13,7 @@
         * [[Using includes|IncludeAction]]
         * [[Check actions|CheckActions]]
         * [[Session save actions|SessionActions]]
-    * [[Auto Execution|AutoRun]]
+    * [[Launchers (Auto Execution)|Launchers]]
     * [[HTTP API|API]]
     * [[Backend API|BackendAPI]]
 * How To Extend
